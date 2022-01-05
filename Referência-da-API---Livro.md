@@ -108,7 +108,7 @@ POST /api/livro
 | `descricao` | `string` | `true` | Descrição do livro |
 | `url_img` | `string` | `true` | URL da capa do livro, deve ser uma URL válida |
 | `preco` | `number` | `true` | Preço do livro, deve ser maior que 0 |
-| `paginas` | `number` | `true` | Págunas do livro, deve ser maior que 0 |
+| `paginas` | `number` | `true` | Páginas do livro, deve ser maior que 0 |
 | `ano_publicacao` | `number` | `true` | Data de publicação da edição do livro, deve ser um ano válido no formato YYYY |
 | `editora` | `string` | `true` | Editora do livro |
 | `autor` | `string` | `true` | Autor do livro |
@@ -163,7 +163,7 @@ PATCH /api/livro/{id}
 | `descricao` | `string` | `false` | Descrição do livro |
 | `url_img` | `string` | `false` | URL da capa do livro, deve ser uma URL válida |
 | `preco` | `number` | `false` | Preço do livro, deve ser maior que 0 |
-| `paginas` | `number` | `false` | Págunas do livro, deve ser maior que 0 |
+| `paginas` | `number` | `false` | Páginas do livro, deve ser maior que 0 |
 | `ano_publicacao` | `number` | `false` | Data de publicação da edição do livro, deve ser um ano válido no formato YYYY |
 | `editora` | `string` | `false` | Editora do livro |
 | `autor` | `string` | `false` | Autor do livro |
