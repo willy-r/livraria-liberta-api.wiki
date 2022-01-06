@@ -5,5 +5,6 @@ Boas vindas a **Livraria Liberta API**, aqui você encontrará a referência com
 A API está com seu deploy no [Heroku]() em: `https://livraria-liberta-api.herokuapp.com/`
 
 - [Livro](https://github.com/willy-r/livraria-liberta-api/wiki/Refer%C3%AAncia-da-API---Livro) → `/api/livro`
-- [Usuário](#TODO) → `/api/usuario`
+- [Usuário](https://github.com/willy-r/livraria-liberta-api/wiki/Refer%C3%AAncia-da-API---Usu%C3%A1rio) → `/api/usuario`
+- [Autenticação](#TODO) → `/api/auth`
 
