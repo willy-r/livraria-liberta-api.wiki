@@ -114,7 +114,7 @@ POST /api/usuario
 
 ```json
 {
-  "error": false,
+  "erro": false,
   "idUsuario": 1
 }
 ```
@@ -159,7 +159,7 @@ PATCH /api/usuario/{id}
 
 ```json
 {
-  "error": false,
+  "erro": false,
   "idUsuario": 1
 }
 ```
@@ -184,7 +184,7 @@ GET /api/usuario/{id}
 
 ```json
 {
-  "error": false,
+  "erro": false,
   "idUsuario": 1
 }
 ```
