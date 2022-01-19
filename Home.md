@@ -6,5 +6,5 @@ A API está com seu deploy no [Heroku]() em: `https://livraria-liberta-api.herok
 
 - [Livro](https://github.com/willy-r/livraria-liberta-api/wiki/Refer%C3%AAncia-da-API---Livro) → `/api/livro`
 - [Usuário](https://github.com/willy-r/livraria-liberta-api/wiki/Refer%C3%AAncia-da-API---Usu%C3%A1rio) → `/api/usuario`
-- [Autenticação](#TODO) → `/api/auth`
+- [Autenticação](https://github.com/willy-r/livraria-liberta-api/wiki/Refer%C3%AAncia-da-API---Autentica%C3%A7%C3%A3o) → `/api/auth`
 
