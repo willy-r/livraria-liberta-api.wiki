@@ -135,7 +135,7 @@ POST /api/livro
 
 ```json
 {
-  "error": false,
+  "erro": false,
   "idLivro": 1
 }
 ```
@@ -183,7 +183,7 @@ PATCH /api/livro/{id}
 
 ```json
 {
-  "error": false,
+  "erro": false,
   "idLivro": 1
 }
 ```
@@ -208,7 +208,7 @@ GET /api/livro/{id}
 
 ```json
 {
-  "error": false,
+  "erro": false,
   "idLivro": 1
 }
 ```
